@@ -1,0 +1,1 @@
+# Implementacja_estymatora_Theil-Sen_na_mikrokontrolerze_typu_STM32
